@@ -1,0 +1,240 @@
+
+/* =========================================
+   STRESS TRIGGER DETECTIVE
+   Isolated navy + teal styles
+   Append to the END of existing App.css
+========================================= */
+
+.std-trigger-detective {
+  margin-top: 24px;
+  border: 1px solid rgba(45, 212, 191, 0.22);
+}
+
+.std-section-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.std-section-heading h2 {
+  margin-top: 4px;
+}
+
+.std-detective-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin: 22px 0;
+  padding: 18px;
+  border: 1px solid rgba(45, 212, 191, 0.2);
+  border-radius: 14px;
+  background: rgba(13, 148, 136, 0.09);
+}
+
+.std-detective-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: rgba(45, 212, 191, 0.13);
+  font-size: 23px;
+}
+
+.std-detective-intro h3 {
+  margin: 0 0 7px;
+}
+
+.std-detective-intro p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.std-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.std-stat-card {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 12px;
+  background: rgba(15, 32, 51, 0.72);
+}
+
+.std-stat-card span {
+  display: block;
+  margin-bottom: 9px;
+  color: #a8b8c9;
+  font-size: 13px;
+}
+
+.std-stat-card strong {
+  color: #5eead4;
+  font-size: 25px;
+  overflow-wrap: anywhere;
+}
+
+.std-observations {
+  margin: 20px 0;
+  padding: 14px 16px;
+  border-left: 3px solid #2dd4bf;
+  border-radius: 8px;
+  background: rgba(15, 118, 110, 0.1);
+}
+
+.std-observations p {
+  margin: 7px 0;
+  line-height: 1.6;
+}
+
+.std-observations p span {
+  color: #5eead4;
+}
+
+.std-subheading {
+  margin: 22px 0 12px;
+}
+
+.std-change-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.std-change {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.17);
+  border-radius: 13px;
+  background: rgba(8, 22, 38, 0.68);
+}
+
+.std-change-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.std-change-top strong {
+  overflow-wrap: anywhere;
+}
+
+.std-change-indicator {
+  padding: 5px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.std-change-indicator.up {
+  color: #fbbf9a;
+  background: rgba(194, 65, 12, 0.16);
+}
+
+.std-change-indicator.down {
+  color: #5eead4;
+  background: rgba(13, 148, 136, 0.16);
+}
+
+.std-change-indicator.changed {
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, 0.15);
+}
+
+.std-change-values {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 18px 0 12px;
+}
+
+.std-change-values > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.std-change-values span {
+  color: #9caec1;
+  font-size: 12px;
+}
+
+.std-change-values strong {
+  color: #e8f1fa;
+  overflow-wrap: anywhere;
+}
+
+.std-change-arrow {
+  color: #5eead4 !important;
+  font-size: 20px !important;
+}
+
+.std-change > p {
+  margin: 0;
+  color: #aebfd0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.std-detective-action {
+  margin-top: 22px;
+  padding: 18px;
+  border-radius: 13px;
+  background: rgba(20, 184, 166, 0.07);
+}
+
+.std-detective-action h3 {
+  margin-top: 0;
+}
+
+.std-detective-action ul {
+  margin-bottom: 0;
+  padding-left: 21px;
+}
+
+.std-detective-action li {
+  margin: 9px 0;
+  line-height: 1.6;
+}
+
+.std-small-note {
+  margin-top: 14px;
+  color: #91a4b8;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.std-muted {
+  color: #9fb0c3;
+  line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+  .std-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .std-change-list {
+    grid-template-columns: 1fr;
+  }
+
+  .std-section-heading {
+    align-items: stretch;
+  }
+
+  .std-change-values {
+    gap: 8px;
+  }
+}

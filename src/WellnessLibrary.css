@@ -1,0 +1,17 @@
+.wellness-library { margin-top: 22px; }
+.wl-suggestions { margin-top: 22px; }
+.wl-library-heading { margin-top: 28px; }
+.wl-controls { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 20px 0 12px; }
+.wl-controls label { display: flex; flex-direction: column; gap: 7px; color: var(--muted); font-size: 13px; font-weight: 600; }
+.wl-controls input, .wl-controls select { width: 100%; min-width: 0; padding: 11px 12px; border: 1px solid var(--border, #d9e2e2); border-radius: 10px; background: var(--surface, #fff); color: var(--text, #203033); font: inherit; }
+.wl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
+.wl-card { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; padding: 17px; border: 1px solid var(--border, #d9e2e2); border-radius: 14px; background: var(--surface, #fff); }
+.wl-tag { display: inline-block; padding: 5px 9px; border-radius: 999px; background: var(--soft-teal, #e8f4f2); color: var(--teal, #19565a); font-size: 11px; font-weight: 700; }
+.wl-card h4 { margin: 12px 0 7px; }
+.wl-card p { margin: 0 0 12px; color: var(--muted); font-size: 13px; line-height: 1.65; }
+.wl-card small { margin-top: auto; padding-top: 4px; color: var(--muted); font-size: 11px; }
+.wl-card a { display: inline-flex; margin-top: 14px; color: var(--teal, #19565a); font-size: 13px; font-weight: 700; text-decoration: none; }
+.wl-card a:hover { text-decoration: underline; }
+.wl-count, .wl-empty, .wl-disclaimer { margin-top: 16px; color: var(--muted); font-size: 12px; line-height: 1.7; }
+@media (max-width: 760px) { .wl-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); } .wl-grid { grid-template-columns: 1fr; } }
+@media (max-width: 420px) { .wl-controls { grid-template-columns: 1fr; } }

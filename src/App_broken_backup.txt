@@ -1,0 +1,106 @@
+
+const recommendationSets = {
+  Low: {
+    title: "Your Daily Wellness Mission",
+    description:
+      "Your current score is low. Build healthy habits with small movement breaks, mindful attention and a balanced daily routine.",
+    actions: [
+      "🌿 2-minute posture reset: relax your shoulders, unclench your jaw and sit comfortably.",
+      "🚶 5-minute movement break: walk gently or move your arms and legs at a comfortable pace.",
+      "💧 Take a water break and step away from your screen for a moment.",
+      "🌙 Keep a regular sleep and wake-up routine.",
+    ],
+    videos: [
+      {
+        title: "5-Minute Stretch & Mobility",
+        description:
+          "Learn gentle flexibility movements. Choose only movements that feel comfortable.",
+        url: "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/",
+      },
+      {
+        title: "Beginner's Guided Meditation",
+        description:
+          "Explore guided breath awareness and body-scan meditation.",
+        url: "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-meditate-for-beginners/",
+      },
+    ],
+  },
+
+  Normal: {
+    title: "Focus & Recharge Challenge",
+    description:
+      "Your score is in the normal range. Try a short reset to support concentration and prevent work or study fatigue.",
+    actions: [
+      "🎯 3-minute focus reset: choose one small task and ignore other tasks temporarily.",
+      "🚶 5-minute mindful walk: notice the ground beneath your feet and your surroundings.",
+      "🪑 Desk reset: stand up if comfortable, roll your shoulders gently and relax your hands.",
+      "📝 Write down one priority for your next work or study session.",
+    ],
+    videos: [
+      {
+        title: "Short Stress-Management Videos",
+        description:
+          "Explore practical techniques for recognising stress and regaining a sense of control.",
+        url: "https://www.nhsinform.scot/healthy-living/mental-wellbeing/breathing-and-relaxation-exercises/grounding-exercises/",
+      },
+      {
+        title: "Gentle Strength & Flexibility",
+        description:
+          "Learn about safe, gradual movement and flexibility activities.",
+        url: "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/",
+      },
+    ],
+  },
+
+  Moderate: {
+    title: "Pause, Breathe & Reset",
+    description:
+      "Your score is in the moderate range. Pause your current task if possible and try a gentle calming activity before returning to it.",
+    actions: [
+      "🌬️ 5-minute comfortable breathing: breathe gently in and out without forcing or holding your breath.",
+      "🧘 Relax your shoulders and hands. Stop any movement that causes discomfort.",
+      "🧩 Break your biggest task into one small, manageable next step.",
+      "📵 Take a short break from notifications and other distractions.",
+    ],
+    videos: [
+      {
+        title: "NHS Guided Breathing Exercise",
+        description:
+          "Follow a gentle breathing technique at your own comfortable pace.",
+        url: "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+      },
+      {
+        title: "Guided Deep Relaxation",
+        description:
+          "Explore a guided relaxation exercise and practise only what feels comfortable.",
+        url: "https://www.nhsinform.scot/healthy-living/mental-wellbeing/stress/breathing-and-relaxation-exercises-for-stress/",
+      },
+    ],
+  },
+
+  High: {
+    title: "Your Gentle Recovery Space",
+    description:
+      "Your score is in the high range. There is no need to force an exercise or finish every task immediately. Choose one gentle step and seek support if needed.",
+    actions: [
+      "🪑 Find a comfortable, quiet place and allow yourself a short pause.",
+      "👀 Grounding exercise: name 5 things you see, 4 you feel, 3 you hear, 2 you smell and 1 you taste.",
+      "🌱 If comfortable, breathe naturally and notice your feet resting on the floor. Do not force deep breaths.",
+      "💬 Consider contacting someone you trust if you feel overwhelmed.",
+    ],
+    videos: [
+      {
+        title: "Guided Meditation for Calm & Comfort",
+        description:
+          "Explore a short guided grounding and calming practice from the NHS.",
+        url: "https://www.england.nhs.uk/supporting-our-nhs-people/support-now/wellbeing-apps/bright-sky/calm-amongst-chaos/",
+      },
+      {
+        title: "WHO Stress Management Guide",
+        description:
+          "Explore grounding, making room for difficult feelings and other practical coping skills.",
+        url: "https://www.who.int/publications/b/53604",
+      },
+    ],
+  },
+};
