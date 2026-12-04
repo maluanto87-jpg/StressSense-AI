@@ -1,0 +1,25 @@
+{
+  "model_type": "RandomForestClassifier",
+  "features": [
+    "eda_mean",
+    "eda_std",
+    "eda_min",
+    "eda_max",
+    "temp_mean",
+    "temp_std",
+    "temp_min",
+    "temp_max",
+    "hr_mean",
+    "hr_std",
+    "hr_min",
+    "hr_max"
+  ],
+  "labels": {
+    "0": "Provisional baseline",
+    "1": "Provisional TSST stress period"
+  },
+  "test_accuracy": 1.0,
+  "training_rows": 132,
+  "test_rows": 45,
+  "warning": "Prototype only. Labels are derived from questionnaire timings for one participant, not verified WESAD labels. Test accuracy is not evidence of general stress detection."
+}
